@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# ASP.NET Core
+appsettings*.json
+
+# Entity Framework Migrations database
+*.db
+
+# Node.js / React
+client/node_modules/
+client/build/
+
+# JetBrains IDEs
+.idea/
+
+# Others
+*.log
