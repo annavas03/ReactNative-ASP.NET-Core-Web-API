@@ -17,9 +17,15 @@ namespace UserApi.Controllers
         }
 
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<User>>> GetUsers()
+        public async Task<ActionResult<IEnumerable<User>>> GetUsers(int page = 1, int pageSize = 50)
         {
-            return await _context.Users.ToListAsync();
+            var users = await _context.Users
+                .OrderBy(u => u.Id)
+                .Skip((page - 1) * pageSize)
+                .Take(pageSize)
+                .ToListAsync();
+
+            return Ok(users);
         }
 
         [HttpPost]

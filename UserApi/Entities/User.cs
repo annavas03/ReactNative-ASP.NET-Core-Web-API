@@ -7,5 +7,7 @@
         public string LastName { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
         public string PhotoUrl { get; set; } = string.Empty;
+        public string PasswordHash { get; set; }
+        public string RegistrationMethod { get; set; }
     }
 }
