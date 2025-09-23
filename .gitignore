@@ -1,26 +1,77 @@
+############################
 # Visual Studio
+############################
 .vs/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
 
-# Build results
+############################
+# Build results (C#)
+############################
 bin/
 obj/
 
+############################
 # ASP.NET Core
+############################
 appsettings*.json
 
+############################
 # Entity Framework Migrations database
+############################
 *.db
 
-# Node.js / React
-client/node_modules/
-client/build/
+############################
+# Node.js / React Native / Expo
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
 
+# Expo specific
+.expo/
+.expo-shared/
+web-build/
+
+# Metro / bundler cache
+.cache/
+*.packager
+*.bundle
+*.map
+
+############################
+# Android / iOS builds
+############################
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+*.xcworkspace/
+*.xcuserdata/
+
+############################
 # JetBrains IDEs
+############################
 .idea/
 
-# Others
+############################
+# Logs & OS files
+############################
 *.log
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# Env / Secrets
+############################
+.env
+.env.local
+.env.*.local
